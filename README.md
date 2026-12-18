@@ -1,6 +1,6 @@
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=cjimmy0624"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=cjimmy0624&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181809555%3Fv%3D4&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=cjimmy0624&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181809555%3Fv%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Christopher Jimmy's projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=cjimmy0624&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181809555%3Fu%3D5875b340d60d17b1cae7580d2235953cbdae520b%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=cjimmy0624&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F181809555%3Fu%3D5875b340d60d17b1cae7580d2235953cbdae520b%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Christopher Jimmy's projects" />
 </picture></a>
 
 <picture>
